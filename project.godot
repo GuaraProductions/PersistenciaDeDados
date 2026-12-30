@@ -19,7 +19,7 @@ run/main_scene="uid://cwjhxqkd76h4e"
 config/use_custom_user_dir=true
 config/custom_user_dir_name="PersistenciaDeDados"
 config/features=PackedStringArray("4.6", "Mobile")
-config/icon="res://icon.svg"
+config/icon="res://icon.png"
 
 [rendering]
 
